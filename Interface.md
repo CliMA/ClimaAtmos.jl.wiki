@@ -16,7 +16,9 @@ Climate model users usually want to either test scientific hypotheses related to
 
 ## Current top-level concepts needed
 - ParameterSet
+
 Contains all parameters of the model and domain specification. Needs to give access to parameters and support distributional information.
+
 - DiscretizedDomain
 Contains the abstract domain information and parameters that specify the discretization.
 - EquationSet
