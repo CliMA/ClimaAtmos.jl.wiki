@@ -14,7 +14,7 @@ Climate model users usually want to either test scientific hypotheses related to
 - Design should allow for bulk of model development by scientists to occur in building right-hand sides and their components (this includes parameterizations).
 - Allow for centralized parameter sets to connect with DA/ML work.
 
-## Current top-level concepts needed
+## Current top-level design components
 - ParameterSet
 
 Contains all parameters of the model and domain specification. Needs to give access to parameters and support distributional information.
