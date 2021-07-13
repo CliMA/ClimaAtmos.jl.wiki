@@ -1,4 +1,8 @@
 # Current interface first-pass ideas
+
+## User stories
+Climate model users usually want to either test scientific hypotheses related to adjusting forcing terms or boundary conditions (e.g., they want to take an almost complete model and tweak parameters or a select few component), or they want to add a modified model component and analyze its properties (e.g., testing out a different convection scheme).
+
 ## Requirements
 - User-friendly -> hierarchy of structures that allow progressively more defaults
 - Allows for REPL-driven development -> plotting and inspection
@@ -7,7 +11,8 @@
 => ideally several models can be worked on in parallel (avoiding PR queues)
 - Allows for complex time-stepping schemes to be used (splitting of tendencies)
 => Default splitting of a model should yield explicit right-hand side, more sophisticated splitting types can be applied to generate sets of right-hand side functions.
-- Design should allow for bulk of model development by scientists to occur in building right-hand sides.
+- Design should allow for bulk of model development by scientists to occur in building right-hand sides and their components (this includes parameterizations).
+- Allow for centralized parameter sets to connect with DA/ML work.
 
 ## Current top-level concepts needed
 - ParameterSet
@@ -21,6 +26,8 @@
 - Callbacks
 - Simulation
 
+# Contribution goals
+Ultimately the code needs to get out of the way of the scientists and integrate well with existing science workflows. This means that layers around the core equations need to be lightweight to allow for the debugging of physics and parameterization bugs. We want scientits from many areas to be able to contribute to the codebase. A measure of success could be PRs lead by scientists or code adoption.
 
 # Compare design ideas to our current interfaces
 
