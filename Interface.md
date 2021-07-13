@@ -1,4 +1,4 @@
-# Current interface first-pass ideas
+# Current interface ideas
 
 ## User stories
 Climate model users usually want to either test scientific hypotheses related to adjusting forcing terms or boundary conditions (e.g., they want to take an almost complete model and tweak parameters or a select few component), or they want to add a modified model component and analyze its properties (e.g., testing out a different convection scheme).
