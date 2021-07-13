@@ -16,15 +16,25 @@ Climate model users usually want to either test scientific hypotheses related to
 
 ## Current top-level concepts needed
 - ParameterSet
+Contains all parameters of the model and domain specification. Needs to give access to parameters and support distributional information.
 - DiscretizedDomain
+Contains the abstract domain information and parameters that specify the discretization.
 - EquationSet
+Contains information about the equations we want to solve (physics components, etc.)
 - BoundaryConditions
+Boundary conditions for all variables.
 - InitialCondititons
+Initial conditions for all variables.
 - Model
+Serves as a container and helps with defaults (e.g., IdealizedDryAtmosModel).
 - SplittingStyle
+Serves to define the kind of splitting applied to a model (e.g., Implicit-Explicit for sound, etc.).
 - TimeStepper
+Contains ODE solver specification.
 - Callbacks
+Monitoring and diagnostics tools.
 - Simulation
+Controls the assembly of the model and timesteppers.
 
 # Contribution goals
 Ultimately the code needs to get out of the way of the scientists and integrate well with existing science workflows. This means that layers around the core equations need to be lightweight to allow for the debugging of physics and parameterization bugs. We want scientists from many areas to be able to contribute to the codebase. A measure of success could be PRs lead by scientists or code adoption.
