@@ -1,4 +1,29 @@
-# Aleph.jl
+# Current interface first-pass ideas
+## Requirements
+- User-friendly -> hierarchy of structures that allow progressively more defaults
+- Allows for REPL-driven development -> plotting and inspection
+=> small, functional, and modular components
+- Allows for different parallel models (rapid-prototyping in parallel for different science goals)
+=> ideally several models can be worked on in parallel (avoiding PR queues)
+- Allows for complex time-stepping schemes to be used (splitting of tendencies)
+=> Default splitting of a model should yield explicit right-hand side, more sophisticated splitting types can be applied to generate sets of right-hand side functions.
+- Design should allow for bulk of model development by scientists to occur in building right-hand sides.
+
+## Current top-level concepts needed
+- ParameterSet
+- DiscretizedDomain
+- EquationSet
+- BoundaryConditions
+- InitialCondititons
+- SplittingStyle
+- TimeStepper
+- Callbacks
+- Simulation
+
+
+# Compare design ideas to our current interfaces
+
+## Aleph.jl
 
 1. `ModelSetup`
   - `equations`: an `AbstractEquationSet`, e.g. `ThreeDimensionalEuler`
@@ -12,8 +37,7 @@
   - `timestepper`
   - `callbacks`
 
-
-# Oceananigans.jl
+## Oceananigans.jl
 
 1. an `AbstractModel`, e.g. `IncompressibleModel`
   - `architecture`
