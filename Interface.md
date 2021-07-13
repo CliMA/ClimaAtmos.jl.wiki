@@ -27,7 +27,7 @@ Climate model users usually want to either test scientific hypotheses related to
 - Simulation
 
 # Contribution goals
-Ultimately the code needs to get out of the way of the scientists and integrate well with existing science workflows. This means that layers around the core equations need to be lightweight to allow for the debugging of physics and parameterization bugs. We want scientits from many areas to be able to contribute to the codebase. A measure of success could be PRs lead by scientists or code adoption.
+Ultimately the code needs to get out of the way of the scientists and integrate well with existing science workflows. This means that layers around the core equations need to be lightweight to allow for the debugging of physics and parameterization bugs. We want scientists from many areas to be able to contribute to the codebase. A measure of success could be PRs lead by scientists or code adoption.
 
 # Compare design ideas to our current interfaces
 
