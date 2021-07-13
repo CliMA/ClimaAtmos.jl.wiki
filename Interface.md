@@ -15,6 +15,7 @@
 - EquationSet
 - BoundaryConditions
 - InitialCondititons
+- Model
 - SplittingStyle
 - TimeStepper
 - Callbacks
