@@ -20,22 +20,39 @@ Climate model users usually want to either test scientific hypotheses related to
 Contains all parameters of the model and domain specification. Needs to give access to parameters and support distributional information.
 
 - DiscretizedDomain
+
 Contains the abstract domain information and parameters that specify the discretization.
+
 - EquationSet
-Contains information about the equations we want to solve (physics components, etc.)
+
+Contains information about the equations we want to solve (physics components, etc.).
+
 - BoundaryConditions
+
 Boundary conditions for all variables.
+
 - InitialCondititons
+
 Initial conditions for all variables.
+
 - Model
+
 Serves as a container and helps with defaults (e.g., IdealizedDryAtmosModel).
+
 - SplittingStyle
+
 Serves to define the kind of splitting applied to a model (e.g., Implicit-Explicit for sound, etc.).
+
 - TimeStepper
+
 Contains ODE solver specification.
+
 - Callbacks
+
 Monitoring and diagnostics tools.
+
 - Simulation
+
 Controls the assembly of the model and timesteppers.
 
 # Contribution goals
