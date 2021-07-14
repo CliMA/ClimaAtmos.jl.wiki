@@ -71,6 +71,7 @@ Ultimately the code needs to get out of the way of the scientists and integrate 
   - `backend`: what engine to use
   - `discretized_domain`
   - `model` the `ModelSetup` object
+  - `splitting` default to `NoSplitting`
   - `timestepper`
   - `callbacks`
 
