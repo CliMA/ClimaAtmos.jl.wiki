@@ -1,1 +1,1 @@
-Welcome to the Aleph.jl wiki!
+Welcome to the ClimaAtmos.jl wiki!
