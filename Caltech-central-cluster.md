@@ -30,3 +30,12 @@ julia --project=$CA_EXAMPLE -e 'using Pkg; Pkg.precompile()'
 julia --project=$CA_EXAMPLE -e 'using Pkg; Pkg.status()'
 
 srun julia --project=$CA_EXAMPLE $DRIVER --config_file $CONFIG_FILE
+```
+
+If you have any `LocalPreferences.toml` file, change it so that the preferences for `MPIPreferences` are:
+```
+[preferences.MPIPreferences]
+_format = "1.0"
+binary = "MPItrampoline_jll"
+```
+This file might be in your repository, or in your julia environment.
