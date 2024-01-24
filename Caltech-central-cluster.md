@@ -8,7 +8,7 @@ Here is a sbatch script template for setting up simulations using multiple CPUs 
 #SBATCH --time=2:00:00
 
 module purge
-module load julia/1.9.4 cuda/12.2 ucx/1.14.1_cuda-12.2 openmpi/4.1.5_cuda-12.2 nsight-systems/2023.3.1
+module load julia/1.10.0 cuda/12.2 ucx/1.14.1_cuda-12.2 openmpi/4.1.5_cuda-12.2 nsight-systems/2023.3.1
 
 CA_PATH=[YOUR_CLIMAATMOS_PATH]
 CA_EXAMPLE=$CA_PATH'examples/'
