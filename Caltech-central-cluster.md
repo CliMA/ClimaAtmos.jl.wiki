@@ -1,5 +1,7 @@
 ## Sample sbatch script
 
+**THIS PAGE IS OUTDATED** Please, update it!
+
 Here is a sbatch script template for setting up simulations using multiple CPUs on Caltech central cluster. Customize the SBATCH instructions if you need more memory/GPUs.
 ```
 #!/bin/bash
